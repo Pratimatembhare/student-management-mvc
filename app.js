@@ -14,12 +14,11 @@ const __dirname = path.dirname(__filename);
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
 
-
-
-
-
 // Middleware
 app.use(cors());
+
+
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 

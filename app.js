@@ -10,16 +10,12 @@ const app = express();
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-
-
-
-
-
-
-
 // EJS Configuration
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
+
+
+
 
 
 // Middleware

@@ -10,7 +10,6 @@ export const showSignup = (req, res) => {
 export const signup = async (req, res, next) => {
     try {
         const { name, email, password } = req.body;
-
         // Check empty fields
         if (!name || !email || !password) {
             return res.status(400).send("All fields are required");

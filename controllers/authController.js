@@ -1,13 +1,11 @@
 
 import User from "../models/userModel.js";
-
 // Show Signup Page
 export const showSignup = (req, res) => {
     res.render("signup", {
         title: "Create Account"
     });
 };
-
 // Signup Controller
 export const signup = async (req, res, next) => {
     try {

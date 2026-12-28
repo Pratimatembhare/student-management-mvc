@@ -24,6 +24,7 @@ export const createStudent = async (req, res, next) => {
   }
 };
 
+
 // GET ALL STUDENTS
 export const getAllStudents = async (req, res, next) => {
   try {

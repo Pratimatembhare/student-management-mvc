@@ -37,7 +37,6 @@ export const getAllStudents = async (req, res, next) => {
     });
 
 
-
   } catch (error) {
     next(error);
   }
@@ -54,10 +53,6 @@ export const getStudentById = async (req, res, next) => {
         message: "Student not found"
       });
     }
-
-
-
-
     res.status(200).json({
       success: true,
       data: student
@@ -66,9 +61,6 @@ export const getStudentById = async (req, res, next) => {
     next(error);
   }
 };
-
-
-
 
 // UPDATE STUDENT
 export const updateStudent = async (req, res, next) => {
@@ -98,6 +90,9 @@ export const updateStudent = async (req, res, next) => {
     next(error);
   }
 };
+
+
+
 
 // DELETE STUDENT
 export const deleteStudent = async (req, res, next) => {

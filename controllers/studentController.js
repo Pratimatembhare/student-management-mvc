@@ -56,7 +56,7 @@ export const getStudentById = async (req, res, next) => {
     }
 
 
-    
+
 
     res.status(200).json({
       success: true,
@@ -66,6 +66,9 @@ export const getStudentById = async (req, res, next) => {
     next(error);
   }
 };
+
+
+
 
 // UPDATE STUDENT
 export const updateStudent = async (req, res, next) => {

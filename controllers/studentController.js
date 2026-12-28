@@ -92,8 +92,6 @@ export const updateStudent = async (req, res, next) => {
 };
 
 
-
-
 // DELETE STUDENT
 export const deleteStudent = async (req, res, next) => {
   try {
@@ -107,6 +105,7 @@ export const deleteStudent = async (req, res, next) => {
         message: "Student not found"
       });
     }
+
 
     res.status(200).json({
       success: true,

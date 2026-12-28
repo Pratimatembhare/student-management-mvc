@@ -5,7 +5,7 @@ import Student from "../models/studentModel.js";
 export const createStudent = async (req, res, next) => {
   try {
     const { name, email, age, course } = req.body;
-
+    
     const student = await Student.create({
       name,
       email,

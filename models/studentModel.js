@@ -13,7 +13,7 @@ const studentSchema = new mongoose.Schema(
     },
 
 
-    
+
     email: {
       type: String,
       required: [true, "Email is required"],
@@ -22,6 +22,9 @@ const studentSchema = new mongoose.Schema(
       trim: true
     },
 
+
+
+    
     age: {
       type: Number,
       required: [true, "Age is required"],

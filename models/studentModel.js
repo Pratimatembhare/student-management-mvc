@@ -1,9 +1,5 @@
 
 import mongoose from "mongoose";
-
-
-
-
 const studentSchema = new mongoose.Schema(
   {
     name: {
@@ -11,8 +7,6 @@ const studentSchema = new mongoose.Schema(
       required: [true, "Name is required"],
       trim: true
     },
-
-
 
     email: {
       type: String,
@@ -22,17 +16,11 @@ const studentSchema = new mongoose.Schema(
       trim: true
     },
 
-
-
-
     age: {
       type: Number,
       required: [true, "Age is required"],
       min: [1, "Age must be greater than zero"]
     },
-
-
-
 
     course: {
       type: String,
@@ -41,8 +29,6 @@ const studentSchema = new mongoose.Schema(
     }
   },
 
-
-  
   {
     timestamps: true
   }

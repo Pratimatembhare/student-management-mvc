@@ -33,13 +33,16 @@ const studentSchema = new mongoose.Schema(
 
 
 
-    
+
     course: {
       type: String,
       required: [true, "Course is required"],
       trim: true
     }
   },
+
+
+  
   {
     timestamps: true
   }

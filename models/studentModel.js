@@ -24,13 +24,16 @@ const studentSchema = new mongoose.Schema(
 
 
 
-    
+
     age: {
       type: Number,
       required: [true, "Age is required"],
       min: [1, "Age must be greater than zero"]
     },
 
+
+
+    
     course: {
       type: String,
       required: [true, "Course is required"],

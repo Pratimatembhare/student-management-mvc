@@ -34,6 +34,9 @@ const userSchema = new mongoose.Schema(
     }
 );
 
+
+
+
 // Password hashing before saving
 userSchema.pre("save", async function () {
 

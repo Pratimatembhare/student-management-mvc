@@ -1,11 +1,15 @@
 
 import express from "express";
 
-
 import {
+
     signup,
+
     showSignup
+    
 } from "../controllers/authController.js";
+
+
 
 const router = express.Router();
 

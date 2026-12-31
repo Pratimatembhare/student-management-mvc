@@ -17,15 +17,17 @@ router.post("/", createStudent);
 // READ ALL
 router.get("/", getAllStudents);
 
-
-
 // READ SINGLE
 router.get("/:id", getStudentById);
 
 
 
+
+
 // UPDATE
 router.put("/:id", updateStudent);
+
+
 
 // DELETE
 router.delete("/:id", deleteStudent);

@@ -5,6 +5,7 @@ import cors from "cors";
 import path from "path";
 
 import { fileURLToPath } from "url";
+
 import studentRoutes from "./routes/studentRoutes.js";
 import pageRoutes from "./routes/pageRoutes.js";
 import authRoutes from "./routes/authRoutes.js";

@@ -13,6 +13,7 @@ import pageRoutes from "./routes/pageRoutes.js";
 import authRoutes from "./routes/authRoutes.js";
 
 import errorMiddleware from "./middleware/errorMiddleware.js";
+
 const app = express();
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
